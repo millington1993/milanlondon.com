@@ -180,7 +180,7 @@ window.PROJECTS = [
     title: "HUGO Red",
     heading: "HUGO Red 2025",
     year: "2025",
-    description: "HUGO's festive campaign, built around the ties that bring people together.",
+    description: "HUGO's festive campaign.",
     film: "",
     credits: [
       { group: "Team", people: [
