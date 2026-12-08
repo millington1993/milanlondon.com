@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Milan London</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet editorial index, the work speaks
+   IDEA: a four column broadsheet; projects float in the columns like a contact sheet
+   PICTURE: full, uncropped campaign photography
+   COLOUR and TYPE: paper white, ink, thin grey rules; small caps sans with italic serif numerals
+   LAYOUT: home is a four column grid with rules; a project is thumbnail rail, tall image column, info column */
+@font-face{font-family:'Open Sauce Sans';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/open-sauce-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Open Sauce Sans';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/open-sauce-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Open Sauce Sans';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/open-sauce-sans-latin-600-normal.woff2) format('woff2')}
+:root{color-scheme:light;--bg:#f6f6f2;--ink:#111;--mut:#777;--rule:#dcdcd6}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:500 11px/1.4 "Open Sauce Sans",Helvetica,Arial,sans-serif;text-transform:uppercase;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img,video{display:block;width:100%;height:auto}
+video.v916{aspect-ratio:9/16;object-fit:cover}iframe.vim{display:block;width:100%;aspect-ratio:9/16;border:0;pointer-events:none}
+.num{font:italic 400 14px/1 "Instrument Serif",serif;text-transform:none}
+.cols{display:grid;grid-template-columns:1fr 2fr 2fr 1fr}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hdr{position:fixed;inset:0 0 auto;z-index:10;pointer-events:none;padding:12px 10px 14px;background:var(--bg);border-bottom:1px solid var(--rule)}
+.inproj .hdr{border-bottom:0}
+.hdr a,.hdr nav{pointer-events:auto}
+.hdr .c{padding:0 10px}
+.hdr nav{display:grid;grid-template-columns:54px auto;gap:5px 0;width:max-content}
+.hdr nav span{color:var(--mut)}.hdr nav a{color:var(--mut)}.hdr nav a:hover{color:var(--ink)}
+.scroll{position:fixed;right:10px;bottom:12px;z-index:10;background:var(--bg)}
+.mail{position:fixed;right:10px;bottom:30px;z-index:10;background:var(--bg)}
+</style>
+<header class="hdr cols">
+  <div class="c"><a href="#/">Milan London</a></div>
+  <div class="c"></div>
+  <div class="c"><nav><span>01</span><a href="#/about">About</a><span>02</span><a href="mailto:info@milanlondon.com">Contact</a></nav></div>
+  <div class="c">Senior art director + creative lead</div>
+</header>
+<a class="mail" href="mailto:info@milanlondon.com">( Mail )</a>
+<a class="scroll" href="https://www.instagram.com/milanllondon/">( Instagram )</a>
+
+<style>
+.home{position:relative;min-height:100vh;padding:84px 10px 0}
+.home .rules{position:fixed;inset:0;z-index:11;pointer-events:none;padding:0 10px}
+.home .rules div{border-right:1px solid var(--rule)}
+.home .rules div:last-child{border:0}
+.lanes{row-gap:24px;padding:4vh 0 30vh}.lanes .item{padding:0 10px}
+.item{display:grid;gap:6px;transition:opacity .3s}
+.item .cap{display:grid;gap:2px;text-transform:none;font-size:12px}
+.item.r .cap{justify-items:end;text-align:right}
+.item img,.item video{transition:opacity .3s}
+.item{-webkit-tap-highlight-color:transparent}
+@media(hover:hover) and (pointer:fine){.item:hover img,.item:hover video{opacity:.85}.lanes:has(.item:hover) .item:not(:hover){opacity:.35}}
+@media(max-width:800px){.home .rules{display:none}.lanes{grid-template-columns:1fr 1fr!important;gap:32px 12px;padding-top:0}.lanes .item{grid-row:auto!important;grid-column:auto!important;padding:0}.home{padding-top:110px}.hdr{grid-template-columns:1fr 1fr}.hdr .c:nth-child(2),.hdr .c:nth-child(4){display:none}}
+</style>
+<main id="home" class="home">
+  <div class="rules cols"><div></div><div></div><div></div><div></div></div>
+  <div class="lanes cols" id="lanes"></div>
+</main>
+
+<style>
+.proj{display:none;grid-template-columns:.55fr 2.45fr 3fr;padding:84px 10px 120px}
+.rail{position:sticky;top:calc(50vh - 120px);align-self:start;display:grid;gap:4px;width:46px;margin-left:0}
+.rail button{padding:0;border:0;background:none;cursor:pointer;opacity:.35;transition:opacity .2s}
+.rail button.on,.rail button:hover{opacity:1}
+.rail img,.rail video{aspect-ratio:46/32;object-fit:cover}
+.stack{display:grid;gap:10px}
+.stack figure{margin:0;position:relative}
+.stack.land img{aspect-ratio:3/2;object-fit:cover}
+.snd{position:absolute;left:10px;bottom:10px;padding:5px 8px;border:0;background:var(--bg);color:var(--ink);font:inherit;text-transform:uppercase;cursor:pointer}
+.info{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 84px);overflow:auto;scrollbar-width:none;padding:0 0 90px 10px;text-transform:none;font-size:12px;line-height:1.25;color:#666}
+.info .rule{border-top:1px solid var(--rule);margin-bottom:60px}
+.info h1{font:inherit;font-weight:600;color:var(--ink);margin:0 0 15px;white-space:pre-line}
+.info p{margin:0 0 15px;max-width:42ch}
+.info h2{font:inherit;font-weight:600;color:var(--ink);margin:0 0 15px}
+.info .grp{margin:0 0 15px;max-width:42ch}
+.plink{position:fixed;right:10px;top:90px;z-index:11;text-transform:uppercase}
+.pnext{position:fixed;right:10px;bottom:48px;z-index:11;background:var(--bg);text-transform:uppercase}
+@media(max-width:800px){.proj{grid-template-columns:1fr;padding-top:110px}.rail{display:none}.info{position:static;max-height:none;order:-1;padding:0 0 24px}.info .rule{margin-bottom:20px}.plink{position:static;display:block;margin-bottom:12px}.pnext{position:static;display:block;margin-top:16px}}
+</style>
+<section id="proj" class="proj"></section>
+
+<style>
+.about{display:none;padding:94px 10px 120px;min-height:100vh}
+.about .wrap{display:grid;grid-template-columns:1fr 2fr 2fr 1fr}
+.about img{grid-column:2;max-width:80%;margin-top:30vh}
+.about .txt{grid-column:3;padding:30vh 10px 0;display:grid;gap:16px;align-content:start}
+.about p{margin:0;text-transform:none;font-size:12px;max-width:52ch}
+.about .lead{font-size:18px;line-height:1.25;text-transform:uppercase;letter-spacing:-.01em}
+@media(max-width:800px){.about .wrap{grid-template-columns:1fr}.about img,.about .txt{grid-column:1;margin:0;padding:0;max-width:100%}.about{padding-top:110px}.about .txt{padding-top:24px}}
+</style>
+<section id="about" class="about"><div class="wrap">
+  <img src="img/about/web/about.jpg" width="1600" height="1275" alt="ZARA gold jewellery still life with laboratory glassware">
+  <div class="txt">
+    <p>Senior Art Director with over 10 years' experience shaping campaigns, brand identities and creative direction across fashion, luxury and beauty. Experience spans Senior Art Direction Manager at HUGO BOSS, alongside roles at Estée Lauder, Zara, Topshop, ASOS and River Island. Has led global shoots across campaign, OOH, fashion shows and film, translating brand strategy into strong, considered imagery.</p>
+    <p><a href="https://models.com/people/milan-london" target="_blank" rel="noopener">( Selected credits on Models.com )</a></p>
+  </div>
+</div></section>
+
+<script src="projects.js"></script>
+<script>
+{
+const P=(window.PROJECTS||[]).map((p,i)=>({id:p.slug||("project-"+(i+1)),title:p.title,heading:p.heading,year:p.year,text:p.description,video:p.film||"",land:!!p.landscape,thumb:p.thumbnail||"",
+ credits:(p.credits||[]).map(c=>[c.group,c.people||c.text||""]),imgs:p.images||[],home:{lane:i%2?2:3}}));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const POSTER={"boss-resort/web/thumbnail-light-916.mp4":"boss-resort/web/poster.jpg","boss-resort/web/campaign.mp4":"boss-resort/web/poster.jpg"};
+addEventListener("error",e=>{const v=e.target;if(!v||v.tagName!=="VIDEO")return;const n=+(v.dataset.try||0)+1;if(n>3)return;v.dataset.try=n;setTimeout(()=>{if(v.isConnected)v.src=v.getAttribute("src").split("?")[0]+"?r="+n},600*n)},true);
+const im=(k,alt,lazy=true)=>/^vimeo:\d+$/.test(k)?`<iframe class="vim" src="https://player.vimeo.com/video/${k.slice(6)}?background=1&autoplay=1&loop=1&muted=1" allow="autoplay; fullscreen" title="${esc(alt)}"></iframe>`:/\.(mp4|webm|mov)$/i.test(k)?`<video${/-916\./.test(k)?' class="v916"':""} src="img/${esc(k)}"${POSTER[k]?` poster="img/${POSTER[k]}"`:""} autoplay muted loop playsinline preload="${lazy?"metadata":"auto"}" aria-label="${esc(alt)}"></video>`:`<img src="img/${esc(k)}" alt="${esc(alt)}"${lazy?' loading="lazy"':''} decoding="async">`;
+const nn=i=>String(i+1).padStart(2,"0");
+
+/* private edits: hidden selections, not linked from the menu */
+const EDITS={nothing:["boss-samsonite","boss-porsche","boss-performance-26","boss-performance-24","boss-resort"]};
+let L=P,pre="#/",curHome="";
+/* home: one row per project, alternating columns, small gap between each */
+function renderHome(){
+document.getElementById("lanes").innerHTML=L.map((p,i)=>`
+ <a class="item" href="${pre}${p.id}" style="grid-column:${i%2?2:3};grid-row:${i+1}">
+  <div class="cap"><span>${nn(i)}</span><span>${esc(p.title)}</span></div>
+  ${im(p.thumb||p.imgs[0],p.title,i>1)}
+ </a>`).join("");
+}
+const proj=document.getElementById("proj"),home=document.getElementById("home"),about=document.getElementById("about");
+function showProject(i){
+ const p=L[i],nx=L[(i+1)%L.length];
+ const grp=c=>`<h2>${esc(c[0])}</h2><div class="grp">${Array.isArray(c[1])?c[1].map(r=>Array.isArray(r)?`${esc(r[0])}: ${esc(r[1])}`:esc(r)).join("<br>"):esc(c[1])}</div>`;
+ proj.innerHTML=`
+ <div class="rail">${p.imgs.map((k,j)=>`<button data-j="${j}" aria-label="Image ${j+1}">${im(k,"",false)}</button>`).join("")}</div>
+ <div class="stack${p.land?" land":""}">${p.imgs.map((k,j)=>`<figure id="i${j}">${im(k,p.title+", image "+(j+1),j>0)}</figure>`).join("")}</div>
+ <div class="info">
+  <div class="rule"></div>
+  <h1>${esc(p.heading||p.title)}</h1>
+  ${p.text?`<p>${esc(p.text)}</p>`:""}
+  ${p.credits.map(grp).join("")}
+ </div>
+ ${p.video?`<a class="plink" href="${p.video}">( Link )</a>`:""}
+ ${L.length>1?`<a class="pnext" href="${pre}${nx.id}">( Next project )</a>`:""}`;
+ const btns=[...proj.querySelectorAll(".rail button")];
+ btns.forEach(b=>b.onclick=()=>document.getElementById("i"+b.dataset.j).scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"}));
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)btns.forEach(b=>b.classList.toggle("on",b.dataset.j===e.target.id.slice(1)))}),{rootMargin:"-45% 0px -50% 0px"});
+ proj.querySelectorAll("figure").forEach(f=>io.observe(f));
+ btns[0]&&btns[0].classList.add("on");
+ proj.querySelectorAll(".stack video").forEach(v=>{if(/-loop\./.test(v.src))return;const b=document.createElement("button");b.type="button";b.className="snd";b.textContent="( Sound on )";b.onclick=()=>{const on=v.muted;proj.querySelectorAll(".stack video").forEach(o=>{o.muted=true});proj.querySelectorAll(".snd").forEach(o=>{o.textContent="( Sound on )"});if(on){v.muted=false;v.currentTime=0;v.play();b.textContent="( Sound off )"}};v.parentNode.appendChild(b)});
+}
+function route(){
+ let id=location.hash.replace(/^#\/?/,"");
+ const seg=id.split("/"),ed=EDITS[seg[0]]?seg[0]:"";
+ if(ed){L=EDITS[ed].map(s=>P.find(p=>p.id===s)).filter(Boolean);pre="#/"+ed+"/";id=seg[1]||""}else{L=P;pre="#/"}
+ if(curHome!==pre){renderHome();curHome=pre}
+ document.querySelector(".hdr .c:first-child a").setAttribute("href",pre);
+ document.querySelector('.hdr nav a[href$="about"]').setAttribute("href",pre+"about");
+ const i=L.findIndex(p=>p.id===id);
+ home.style.display=i<0&&id!=="about"?"block":"none";
+ about.style.display=id==="about"?"block":"none";
+ proj.style.display=i>=0?"grid":"none";document.body.classList.toggle("inproj",i>=0);
+ if(i>=0){showProject(i);document.title=P[i].title+", Milan London"}else document.title="Milan London, Art Direction";
+ scrollTo(0,0);
+}
+addEventListener("hashchange",route);route();
+}
+</script>
+</body>
+</html>
