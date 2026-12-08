@@ -194,7 +194,8 @@ window.PROJECTS = [
         ["Makeup Artist", "Paco Garrigues"],
         ["Casting Director", "Julie Sinios"],
         ["Videographer", "Aran Martinez"]
-      ]}
+      ]},
+      { group: "Models", text: "Colin Jones, Indira Scott, Mathieu Simoneau, Noah Becker" }
     ],
     thumbnail: "hugo-red/web/02.jpg",
     images: ["hugo-red/web/01.mp4", "hugo-red/web/02.jpg", "hugo-red/web/03.jpg", "hugo-red/web/04.jpg", "hugo-red/web/05.jpg", "hugo-red/web/06.mp4", "hugo-red/web/07.jpg", "hugo-red/web/08.jpg", "hugo-red/web/09.jpg", "hugo-red/web/10.jpg", "hugo-red/web/11.mp4"]
