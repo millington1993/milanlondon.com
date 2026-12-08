@@ -167,9 +167,10 @@ window.PROJECTS = [
         ["Fashion Editor and Stylist", "Gro Curtis"],
         ["Hair Stylist", "Egon Crivillers"],
         ["Makeup Artist", "Paco Garrigues"],
-        ["Casting Director", "Julie Sinios"]
+        ["Casting Director", "Julie Sinios"],
+        ["Videographer", "Aran Martinez"]
       ]},
-      { group: "Models", text: "Colin Jones, Indira Scott, Mathieu Simoneau" }
+      { group: "Models", text: "Colin Jones, Indira Scott, Mathieu Simoneau, Noah Becker" }
     ],
     thumbnail: "hugo-blue/web/02.jpg",
     images: ["hugo-blue/web/01.mp4", "hugo-blue/web/02.jpg", "hugo-blue/web/03.jpg", "hugo-blue/web/04.jpg", "hugo-blue/web/05.jpg", "hugo-blue/web/06.mp4", "hugo-blue/web/07.jpg", "hugo-blue/web/08.jpg", "hugo-blue/web/10.mp4"]
@@ -191,7 +192,8 @@ window.PROJECTS = [
         ["Fashion Editor and Stylist", "Gro Curtis"],
         ["Hair Stylist", "Egon Crivillers"],
         ["Makeup Artist", "Paco Garrigues"],
-        ["Casting Director", "Julie Sinios"]
+        ["Casting Director", "Julie Sinios"],
+        ["Videographer", "Aran Martinez"]
       ]}
     ],
     thumbnail: "hugo-red/web/02.jpg",
