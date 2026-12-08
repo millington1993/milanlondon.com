@@ -38,12 +38,13 @@ window.PROJECTS = [
       ]},
       { group: "BOSS", people: [
         ["Creative Director", "Marco Falcioni"],
+        ["Stylist/Fashion Editor", "Vanessa Reid"],
         ["Head of Global Content", "Stephan Dimu"],
         ["Head of Global Production", "Tarik Bouhraoua"],
         ["Team Leader Art Direction", "Basile Theet"],
         ["Editor in Chief", "Ben Cobb"],
         ["Casting Director", "Piergiorgio Del Moro"],
-        ["Stylists", "Vanessa Reid, Alex Badia, George Cortina, Luke Day, Ugo Mozie"],
+        ["Stylists", "Alex Badia, George Cortina, Luke Day, Ugo Mozie"],
         ["Hair", "Holli Smith"],
         ["Make Up", "Yadim"]
       ]},
