@@ -81,7 +81,7 @@ window.PROJECTS = [
     title: "BOSS Performance 26",
     heading: "BOSS Performance 2026",
     year: "2026",
-    description: "Tailoring in suspension. Featuring Yoann Bourgeois, BOSS Performance pieces shot to stretch, breathe and move with the body.",
+    description: "Tailoring in suspension. Inspired by and featuring Yoann Bourgeois, BOSS Performance pieces shot to stretch, breathe and move with the body.",
     film: "",
     credits: [
       { group: "Team", people: [
