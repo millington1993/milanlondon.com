@@ -81,7 +81,7 @@ window.PROJECTS = [
     title: "BOSS Performance 26",
     heading: "BOSS Performance 2026",
     year: "2026",
-    description: "Inspired by the work of artist Yoann Bourgeois, whose performances play with balance and suspension. The campaign puts BOSS Performance tailoring in motion, showing Tech Wool, Tech Linen and AirWool pieces that stretch, breathe and move with the body.",
+    description: "Tailoring in suspension. Inspired by Yoann Bourgeois, BOSS Performance pieces shot to stretch, breathe and move with the body.",
     film: "",
     credits: [
       { group: "Team", people: [
