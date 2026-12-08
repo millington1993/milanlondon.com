@@ -301,7 +301,7 @@ window.PROJECTS = [
     title: "ZARA x Gold",
     heading: "ZARA x Gold Editorial 2019",
     year: "2019",
-    description: "A study of gold as habit, not occasion. An experiment in shooting jewellery where it actually lives: the sink, the bedside, the hallway.",
+    description: "A study of gold as habit, not occasion. An experiment in shooting jewellery where it lives.",
     film: "",
     credits: [
       { group: "Team", people: [
