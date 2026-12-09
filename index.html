@@ -55,12 +55,12 @@ video.v916{aspect-ratio:9/16;object-fit:cover}iframe.vim{display:block;width:100
 .home .rules div{border-right:1px solid var(--rule)}
 .home .rules div:last-child{border:0}
 .lanes{row-gap:24px;padding:4vh 0 30vh}.lanes .item{padding:0 10px}
-.item{display:grid;gap:6px;transition:opacity .3s}
-.item .cap{display:grid;gap:2px;text-transform:none;font-size:12px}
+.item{display:grid;gap:6px;align-content:start;align-self:start;transition:opacity .3s}
+.item .cap{display:grid;gap:2px;align-content:start;text-transform:none;font-size:12px}
 .item.r .cap{justify-items:end;text-align:right}
 .item img,.item video{transition:opacity .3s}
 .item{-webkit-tap-highlight-color:transparent}
-@media(hover:hover) and (pointer:fine){.item:hover img,.item:hover video{opacity:.85}.lanes:has(.item:hover) .item:not(:hover){opacity:.35}}
+@media(hover:hover) and (pointer:fine){.lanes.dim .item:not(.on){opacity:.35}}
 @media(max-width:800px){.home .rules{display:none}.lanes{grid-template-columns:1fr 1fr!important;gap:32px 12px;padding-top:0}.lanes .item{grid-row:auto!important;grid-column:auto!important;padding:0}.home{padding-top:110px}.hdr{grid-template-columns:1fr 1fr}.hdr .c:nth-child(2),.hdr .c:nth-child(4){display:none}}
 </style>
 <main id="home" class="home">
@@ -129,6 +129,12 @@ document.getElementById("lanes").innerHTML=L.map((p,i)=>`
   ${im(p.thumb||p.imgs[0],p.title,i>1)}
  </a>`).join("");
 }
+/* hover fade: follow the cursor, also while scrolling */
+{const ln=document.getElementById("lanes");let x=-1,y=-1;
+const upd=()=>{const el=x<0?null:document.elementFromPoint(x,y),it=el&&el.closest("#lanes .item");ln.classList.toggle("dim",!!it);ln.querySelectorAll(".item.on").forEach(o=>{if(o!==it)o.classList.remove("on")});it&&it.classList.add("on")};
+addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;x=e.clientX;y=e.clientY;upd()},{passive:true});
+addEventListener("scroll",upd,{passive:true});
+document.addEventListener("pointerleave",()=>{x=y=-1;upd()});addEventListener("blur",()=>{x=y=-1;upd()});addEventListener("hashchange",()=>{x=y=-1;upd()})}
 const proj=document.getElementById("proj"),home=document.getElementById("home"),about=document.getElementById("about");
 function showProject(i){
  const p=L[i],nx=L[(i+1)%L.length];
