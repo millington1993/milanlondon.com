@@ -44,7 +44,7 @@ window.PROJECTS = [
         ["Team Leader Art Direction", "Basile Theet"],
         ["Editor in Chief", "Ben Cobb"],
         ["Casting Director", "Piergiorgio Del Moro"],
-        ["Stylists", "Alex Badia, George Cortina, Luke Day, Ugo Mozie"],
+        ["Stylists", "Alex Badia, George Cortina, Luke Day, Ugo\u00a0Mozie"],
         ["Hair", "Holli Smith"],
         ["Make Up", "Yadim"]
       ]},
@@ -57,7 +57,7 @@ window.PROJECTS = [
     title: "BOSS x Porsche",
     heading: "BOSS x Porsche 2024",
     year: "2024",
-    description: "A campaign concept built around car meet culture, capturing momentum and style for the BOSS x Porsche collection.",
+    description: "A campaign concept built around car meet culture, capturing momentum and style for the BOSS\u00a0x\u00a0Porsche\u00a0collection.",
     film: "",
     credits: [
       { group: "Team", people: [
@@ -105,7 +105,7 @@ window.PROJECTS = [
     title: "BOSS x Samsonite",
     heading: "BOSS x Samsonite 2024\nSocial Campaign",
     year: "2024",
-    description: "Travel, rescaled. One oversized suitcase turned a partnership launch into a scroll-stopping, product-first moment.",
+    description: "Travel, rescaled. One oversized suitcase turned a partnership launch into a scroll-stopping, product\u2011first\u00a0moment.",
     film: "",
     credits: [
       { group: "Team", people: [
@@ -140,7 +140,7 @@ window.PROJECTS = [
         ["Senior Art Direction Manager", "Milan London"],
         ["Global Head of Content", "Stephan Dimu"],
         ["Team Leader Art Direction", "Basile Theet"],
-        ["Manager Producer Global Content", "Johanna Von Bismarck"],
+        ["Manager Producer\u00a0Global\u00a0Content", "Johanna\u00a0Von\u00a0Bismarck"],
         ["Photographer", "Amit Israeli"],
         ["Stylist", "Tony Cook"],
         ["Set Designer", "Samuel Pidgen"],
